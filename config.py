@@ -1,0 +1,3 @@
+MAX_FILE_CHAR_LENGTH = 10000
+MODEL = "gemini-2.0-flash-001"
+MAX_ITER = 20
